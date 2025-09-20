@@ -1,0 +1,19 @@
+.formHead{
+    display: flex;
+    align-items: center;
+    margin-left: 400px;
+}
+
+.userName{
+
+        margin-left: 400px;
+
+}
+
+button{
+    background-color: rgb(57, 57, 116);
+}
+
+.email{
+    margin: 20px;
+}
